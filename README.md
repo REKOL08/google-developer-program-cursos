@@ -5,12 +5,12 @@ Tablero central de mi avance. Cada curso tiene **su propio repositorio** con bit
 ## Tablero
 
 <!-- TABLERO:INICIO -->
-_Sincronizado: 2026-12-09 17:31 UTC_
+_Sincronizado: 2026-12-09 18:06 UTC_
 
 | Curso | Repo | Avance | Estado | Última actualización |
 |---|---|---|---|---|
 | Primeros pasos con Google AI Studio y la API de Gemini con Node.js | [curso-gemini-api-nodejs](https://github.com/REKOL08/curso-gemini-api-nodejs) | 33% | 🟡 en_curso | 2026-12-09 |
-| ADK: de los conceptos básicos a agentes multiherramienta (y multimodales) | [curso-adk-agentes](https://github.com/REKOL08/curso-adk-agentes) | 0% | ⬜ no_iniciado | 2026-12-09 |
+| ADK: de los conceptos básicos a agentes multiherramienta (y multimodales) | [curso-adk-agentes](https://github.com/REKOL08/curso-adk-agentes) | 0% | 🟡 en_curso | 2026-12-09 |
 | Ciencia de datos asistida por IA con BigQuery y Gemini | [curso-bigquery-gemini](https://github.com/REKOL08/curso-bigquery-gemini) | 0% | ⬜ no_iniciado | 2026-12-09 |
 <!-- TABLERO:FIN -->
 

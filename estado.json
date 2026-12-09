@@ -1,5 +1,5 @@
 {
-  "sincronizado": "2026-12-09 17:31 UTC",
+  "sincronizado": "2026-12-09 18:06 UTC",
   "cursos": [
     {
       "id": "gemini-api-nodejs",
@@ -11,7 +11,7 @@
     {
       "id": "adk-agentes",
       "repo": "REKOL08/curso-adk-agentes",
-      "estado": "no_iniciado",
+      "estado": "en_curso",
       "porcentaje": 0,
       "actualizado": "2026-12-09"
     },
