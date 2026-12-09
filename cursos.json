@@ -1,0 +1,25 @@
+{
+  "cursos": [
+    {
+      "id": "gemini-api-nodejs",
+      "titulo": "Primeros pasos con Google AI Studio y la API de Gemini con Node.js",
+      "repo": "REKOL08/curso-gemini-api-nodejs",
+      "url": "https://me.developers.google.com/learning/pathways/developers/learn/pathways/solution-ai-gemini-101",
+      "agente": "registro-gemini-api"
+    },
+    {
+      "id": "adk-agentes",
+      "titulo": "ADK: de los conceptos básicos a agentes multiherramienta (y multimodales)",
+      "repo": "REKOL08/curso-adk-agentes",
+      "url": "https://codelabs.developers.google.com/multi-tool-ai-agent-adk",
+      "agente": "registro-adk"
+    },
+    {
+      "id": "bigquery-gemini",
+      "titulo": "Ciencia de datos asistida por IA con BigQuery y Gemini",
+      "repo": "REKOL08/curso-bigquery-gemini",
+      "url": "https://codelabs.developers.google.com/codelabs/bigquery-data-science-notebooks",
+      "agente": "registro-bigquery"
+    }
+  ]
+}

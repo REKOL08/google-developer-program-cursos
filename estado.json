@@ -1,0 +1,26 @@
+{
+  "sincronizado": "2026-12-09 16:56 UTC",
+  "cursos": [
+    {
+      "id": "gemini-api-nodejs",
+      "repo": "REKOL08/curso-gemini-api-nodejs",
+      "estado": "no_iniciado",
+      "porcentaje": 0,
+      "actualizado": "2026-12-09"
+    },
+    {
+      "id": "adk-agentes",
+      "repo": "REKOL08/curso-adk-agentes",
+      "estado": "no_iniciado",
+      "porcentaje": 0,
+      "actualizado": "2026-12-09"
+    },
+    {
+      "id": "bigquery-gemini",
+      "repo": "REKOL08/curso-bigquery-gemini",
+      "estado": "no_iniciado",
+      "porcentaje": 0,
+      "actualizado": "2026-12-09"
+    }
+  ]
+}
