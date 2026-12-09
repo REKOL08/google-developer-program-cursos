@@ -1,11 +1,11 @@
 {
-  "sincronizado": "2026-12-09 17:04 UTC",
+  "sincronizado": "2026-12-09 17:31 UTC",
   "cursos": [
     {
       "id": "gemini-api-nodejs",
       "repo": "REKOL08/curso-gemini-api-nodejs",
       "estado": "en_curso",
-      "porcentaje": 17,
+      "porcentaje": 33,
       "actualizado": "2026-12-09"
     },
     {
