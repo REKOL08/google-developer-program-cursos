@@ -2,16 +2,22 @@
 
 Fecha: 11 de diciembre de 2026 · Presentan: Annie Wang y Rachel Myers
 
-## Pendiente (hacerlo yo)
+## Avance
 
-- [ ] Canjear los créditos con una **cuenta personal** de Google (la cuenta no personal da el error CRED-101): https://goo.gle/devfest2026
-- [ ] En esa página: crear el proyecto de Google Cloud del evento
-- [ ] Abrir Cloud Shell con la misma cuenta y correr el laboratorio
+- [x] Créditos reclamados y proyecto creado con una cuenta personal de Google (con la cuenta institucional da el error CRED-101)
+- [x] Cloud Shell listo: repo clonado, setup_project.sh y setup_codelab.sh ejecutados
+- [x] Sesión 1a hecha: el agente del día uno saca 0/8, como en el laboratorio
+- [ ] Seguir con 1b, 1c y la Sesión 2 al ritmo de la presentación
 - [ ] Enviar un regalo a Ribbon Village
-- [ ] Al terminar, limpiar para que no siga corriendo (ver abajo)
+- [ ] Al terminar: limpiar para que no siga corriendo (ver abajo)
+
+Avisos:
+- Si el traductor automático de Chrome está activo, el banco de trabajo falla con el error insertBefore: usar la página en inglés (mostrar original).
+- El crédito del evento vence en pocas horas; revisar la fecha exacta en la página de créditos.
 
 ## Enlaces
 
+- Créditos: https://goo.gle/devfest2026
 - Laboratorio (hay versión en español): https://goo.gle/devfest2026lab
 - Código: https://github.com/gca-americas/agent-eval-workshop
 - Árbol 3D: https://ribbon-village-680476413759.us-central1.run.app/e/devfest/tree
@@ -26,7 +32,7 @@ cd ~/agent-eval-workshop
 ./setup_codelab.sh
 ```
 
-El banco de trabajo queda en el puerto 4700. Código de evento por defecto: devfest.
+El banco de trabajo queda en el puerto 4700 (Vista previa en la Web, cambiar puerto a 4700). Código de evento por defecto: devfest.
 
 Limpieza:
 
