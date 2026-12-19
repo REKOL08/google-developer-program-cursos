@@ -5,7 +5,7 @@ Tablero central de mi avance. Cada curso tiene **su propio repositorio** con bit
 ## Tablero
 
 <!-- TABLERO:INICIO -->
-_Sincronizado: 2026-12-18 18:01 UTC_
+_Sincronizado: 2026-12-19 17:30 UTC_
 
 | Curso | Repo | Avance | Estado | Última actualización |
 |---|---|---|---|---|
